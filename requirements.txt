@@ -1,0 +1,34 @@
+# Büyük Veri Ödevi - Grup 1 Requirements
+
+# Veri İşleme
+pandas==2.1.4
+numpy==1.24.3
+pyarrow==14.0.1
+
+# Kafka
+kafka-python==2.0.2
+confluent-kafka==2.3.0
+
+# Görselleştirme
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.18.0
+folium==0.15.1
+
+# Makine Öğrenimi
+scikit-learn==1.3.2
+xgboost==2.0.3
+
+# Veri İndirme
+requests==2.31.0
+urllib3==2.1.0
+
+# Bitcoin için
+yfinance==0.2.32
+ccxt==4.1.92
+
+# Diğer
+jupyter==1.0.0
+notebook==7.0.6
+ipykernel==6.27.1
+

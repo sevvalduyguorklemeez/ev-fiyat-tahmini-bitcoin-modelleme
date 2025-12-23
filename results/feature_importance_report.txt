@@ -1,0 +1,25 @@
+======================================================================
+FİYATI ETKİLEYEN PARAMETRELERİN ÖNEM SIRALAMASI
+(Gradient Boosting Regression - Feature Importance)
+======================================================================
+
+Sıralama: En etkili olandan en az etkili olana
+
+ 1. Median Income                           Önem: 0.562159 (56.22%)
+ 2. Population Per Household                Önem: 0.133396 (13.34%)
+ 3. Longitude                               Önem: 0.077235 ( 7.72%)
+ 4. Ocean Proximity Encoded                 Önem: 0.076012 ( 7.60%)
+ 5. Latitude                                Önem: 0.071458 ( 7.15%)
+ 6. Housing Median Age                      Önem: 0.036041 ( 3.60%)
+ 7. Rooms Per Household                     Önem: 0.015568 ( 1.56%)
+ 8. Bedrooms Per Room                       Önem: 0.010922 ( 1.09%)
+ 9. Total Bedrooms                          Önem: 0.004753 ( 0.48%)
+10. Households                              Önem: 0.004470 ( 0.45%)
+11. Total Rooms                             Önem: 0.004386 ( 0.44%)
+12. Population                              Önem: 0.003602 ( 0.36%)
+
+======================================================================
+AÇIKLAMA:
+- Önem değeri ne kadar yüksekse, o özellik fiyat tahmininde o kadar etkilidir.
+- Toplam önem değerleri 1.0'a eşittir.
+- Yüzde değerleri, her özelliğin toplam önem içindeki payını gösterir.

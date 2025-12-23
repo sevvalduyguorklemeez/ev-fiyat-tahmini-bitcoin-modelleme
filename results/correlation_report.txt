@@ -1,0 +1,30 @@
+======================================================================
+FİYAT İLE ÖZELLİKLER ARASINDAKİ KORELASYONLAR
+======================================================================
+
+Sıralama: En etkili olandan en az etkili olana
+
+1. Median Income
+   Korelasyon: 0.6881 (Pozitif, Güçlü)
+
+2. Latitude
+   Korelasyon: -0.1442 (Negatif, Zayıf)
+
+3. Total Rooms
+   Korelasyon: 0.1342 (Pozitif, Zayıf)
+
+4. Housing Median Age
+   Korelasyon: 0.1056 (Pozitif, Zayıf)
+
+5. Households
+   Korelasyon: 0.0658 (Pozitif, Zayıf)
+
+6. Total Bedrooms
+   Korelasyon: 0.0497 (Pozitif, Zayıf)
+
+7. Longitude
+   Korelasyon: -0.0460 (Negatif, Zayıf)
+
+8. Population
+   Korelasyon: -0.0246 (Negatif, Zayıf)
+

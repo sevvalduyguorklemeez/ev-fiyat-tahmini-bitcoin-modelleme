@@ -1,0 +1,12 @@
+1. longitude
+2. latitude
+3. housing_median_age
+4. total_rooms
+5. total_bedrooms
+6. population
+7. households
+8. median_income
+9. ocean_proximity_encoded
+10. rooms_per_household
+11. bedrooms_per_room
+12. population_per_household
